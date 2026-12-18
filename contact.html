@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacter Samuel Choisi</title>
+<meta name="claude:search" content="Page de contact d'un site personnel : formulaire avec nom, e-mail, entreprise, objet et message qui prépare un e-mail dans la messagerie du visiteur, et coordonnées directes avec bouton pour copier l'adresse. En-tête jaune, formulaire sur fond blanc et carte de coordonnées.">
+<meta name="description" content="Contacter Samuel Choisi pour un poste de technicien support informatique N2 ou une mission freelance à Paris et en Île-de-France.">
+<link rel="canonical" href="https://cv.samooengine.com/contact.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#f">Aller au formulaire</a>
+
+<nav class="top" aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="me" href="index.html"><span class="mono" aria-hidden="true">SC</span>Samuel Choisi</a>
+    <a class="btn main sm navcta" href="contact.html">Contact</a>
+    <div class="links">
+      <a href="index.html">Accueil</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="services.html">Services</a>
+      <a href="projets.html">Projets</a>
+      <a class="btn main sm" href="contact.html" aria-current="page">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="ph band">
+  <div class="wrap">
+    <div>
+      <h1>Contact</h1>
+      <p class="lead">Un poste de support à pourvoir ou une mission freelance ? Écrivez-moi, je vous réponds rapidement.</p>
+    </div>
+    <aside>Disponible immédiatement à Paris et en Île-de-France, sur site, en hybride ou à distance.</aside>
+  </div>
+</header>
+
+<main>
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px 64px;align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.fld{display:grid;gap:7px}.fld.full{grid-column:1/-1}
+label{font-weight:700;font-size:15px}label span{font-weight:500;color:var(--slate)}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:11px 13px;min-height:48px}
+textarea{resize:vertical;min-height:150px;line-height:1.5}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(47,107,255,.25)}
+.send{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+#st{grid-column:1/-1;font-size:15px}
+#st.err{color:#b42318;font-weight:700}
+#st.ok{background:var(--soft);border-radius:10px;padding:14px 16px}
+#st.ok b{display:block;margin-bottom:4px}
+#st .btn{margin-top:10px}
+.direct{display:grid;gap:12px}
+.way{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding:18px 20px;border:1.5px solid var(--line);border-radius:12px}
+.way span{color:var(--slate);font-size:14px;width:100%}
+.way a{font-size:clamp(18px,2vw,21px);font-weight:800;text-decoration:none;letter-spacing:-.01em;overflow-wrap:anywhere}
+.way a:hover{text-decoration:underline}
+.way .btn{margin-left:auto}
+#copied{width:100%;font-size:14px;font-weight:700;color:var(--ok);min-height:1em}
+@media(max-width:900px){.ct{grid-template-columns:1fr}}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+</style>
+<section class="band" aria-labelledby="h-form">
+  <div class="wrap ct">
+    <div>
+      <h2 id="h-form">Écrire un message</h2>
+      <form id="f" novalidate>
+        <div class="fld"><label for="nom">Nom et prénom</label><input id="nom" name="nom" autocomplete="name" required></div>
+        <div class="fld"><label for="mail">Votre e-mail</label><input id="mail" name="mail" type="email" autocomplete="email" required></div>
+        <div class="fld"><label for="org">Entreprise <span>(facultatif)</span></label><input id="org" name="org" autocomplete="organization"></div>
+        <div class="fld"><label for="objet">Objet</label>
+          <select id="objet" name="objet">
+            <option value="Proposition de poste">Proposition de poste</option>
+            <option value="Mission freelance">Mission freelance</option>
+            <option value="Autre demande">Autre demande</option>
+          </select>
+        </div>
+        <div class="fld full"><label for="msg">Message</label><textarea id="msg" name="msg" rows="6" required placeholder="Le poste ou la mission, le lieu, les dates…"></textarea></div>
+        <div class="send">
+          <button class="btn main" type="submit">Préparer l'e-mail</button>
+          <span class="muted" style="font-size:14px">Votre messagerie s'ouvre avec le message prérempli.</span>
+        </div>
+        <div id="st" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+    <div>
+      <h2 id="h-direct">Me joindre directement</h2>
+      <div class="direct">
+        <div class="way"><span>E-mail</span><a href="mailto:samuel.choisi1@gmail.com">samuel.choisi1@gmail.com</a><button class="btn sm" type="button" data-copy="samuel.choisi1@gmail.com" data-out="copied">Copier l'adresse</button><p id="copied" role="status"></p></div>
+        <div class="way"><span>Téléphone</span><a href="tel:+33782615975">07 82 61 59 75</a></div>
+        <div class="way"><span>LinkedIn</span><a href="https://www.linkedin.com/in/samuel-choisi/" rel="noopener">linkedin.com/in/samuel-choisi</a></div>
+        <div class="way"><span>Localisation</span><p style="font-weight:700">Paris 18e, mobile en Île-de-France</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div>
+      <p class="me"><span class="mono" aria-hidden="true">SC</span>Samuel Choisi</p>
+      <p style="margin-top:12px">Technicien support informatique N2, Paris et Île-de-France.</p>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="services.html">Services</a></li><li><a href="projets.html">Projets</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:samuel.choisi1@gmail.com">samuel.choisi1@gmail.com</a></li><li><a href="tel:+33782615975">07 82 61 59 75</a></li><li><a href="https://www.linkedin.com/in/samuel-choisi/" rel="noopener">LinkedIn</a></li></ul>
+    </div>
+    <p class="copy">© 2026 Samuel Choisi</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script>
+{
+  const TO = 'samuel.choisi1@gmail.com';
+  const f = document.getElementById('f');
+  const st = document.getElementById('st');
+  const objet = document.getElementById('objet');
+  const $ = (id) => document.getElementById(id).value.trim();
+
+  // contact.html#freelance ou contact.html#poste présélectionne l'objet
+  const pick = () => {
+    if (location.hash === '#freelance') objet.value = 'Mission freelance';
+    if (location.hash === '#poste') objet.value = 'Proposition de poste';
+  };
+  pick();
+  addEventListener('hashchange', pick);
+
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    st.className = '';
+    st.textContent = '';
+    const nom = $('nom'), mail = $('mail'), org = $('org'), msg = $('msg');
+    const missing = [];
+    if (!nom) missing.push('votre nom');
+    if (!mail || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) missing.push('un e-mail valide');
+    if (!msg) missing.push('votre message');
+    if (missing.length) {
+      st.className = 'err';
+      st.textContent = 'Il manque ' + missing.join(', ') + '.';
+      return;
+    }
+    const subject = objet.value + ' : ' + nom + (org ? ' (' + org + ')' : '');
+    const body = msg + '\n\n' + nom + (org ? '\n' + org : '') + '\n' + mail;
+    const url = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+    st.className = 'ok';
+    st.innerHTML = '<b>Votre messagerie devrait s\'ouvrir avec le message prérempli.</b>' +
+      'Il ne reste qu\'à cliquer sur « Envoyer ». Rien ne s\'ouvre ? Copiez le message et envoyez-le à ' + TO + '.<br>' +
+      '<button class="btn sm" type="button" id="cpm">Copier le message</button> <span id="cpo"></span>';
+    document.getElementById('cpm').addEventListener('click', async () => {
+      const o = document.getElementById('cpo');
+      try { await navigator.clipboard.writeText('Objet : ' + subject + '\n\n' + body); o.textContent = 'Message copié'; }
+      catch (err) { o.textContent = 'Copie impossible ici.'; }
+    });
+    try { location.href = url; } catch (err) {}
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

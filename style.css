@@ -1,0 +1,149 @@
+/* Samuel Choisi : feuille de style commune à toutes les pages */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--slate:light-dark(#525d69,#a3adb8);--line:light-dark(#e2e5e9,#283038);--soft:light-dark(#f4f5f7,#161c23);--yel:#ffd84a;--dark:#101418;--ok:#1f9d55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"Segoe UI",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(40px,5.2vw,52px)}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:28px}
+h3{font-size:19px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+h4{font-size:17px;font-weight:700;letter-spacing:0;line-height:1.35}
+p{margin:0}a{color:inherit;text-underline-offset:3px}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.soft{background:var(--soft)}
+.muted{color:var(--slate)}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:60ch}
+.sub{color:var(--slate);max-width:62ch;margin:-14px 0 32px;font-size:17px}
+:focus-visible{outline:3px solid #2f6bff;outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;z-index:9;background:var(--bg);padding:8px 12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-family:inherit;font-weight:700;font-size:15px;line-height:1.1;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--soft)}.btn.main:hover{background:var(--ink);opacity:.86}
+.btn.sm{min-height:40px;padding:0 14px;font-size:14px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+
+/* Navigation */
+nav.top{border-bottom:1px solid var(--line);background:var(--bg);padding:0 max(5vw,16px)}
+nav.top .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
+nav.top .me{font-weight:800;text-decoration:none;display:flex;align-items:center;gap:10px;flex:none}
+.mono{width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:800;flex:none}
+nav.top .links{display:flex;align-items:center;gap:2px;overflow-x:auto;margin-left:auto;padding-block:4px}
+nav.top .links a{flex:none;text-decoration:none;padding:10px 13px;border-radius:6px;font-weight:600;font-size:15px;color:var(--slate)}
+nav.top .links a:hover{color:var(--ink);background:var(--soft)}
+nav.top .links a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink);border-radius:0}
+nav.top .links a.btn{color:var(--bg);margin-left:10px;padding:0 16px;border-radius:8px}
+nav.top .links a.btn[aria-current=page]{box-shadow:none}
+nav.top .navcta{display:none}
+@media(min-width:900px){nav.top{position:sticky;top:0;z-index:5}}
+@media(max-width:700px){nav.top .wrap{flex-wrap:wrap;gap:0;padding-block:8px}nav.top .links{margin-left:-9px;width:calc(100% + 9px)}nav.top .links a{padding:10px 8px;font-size:14.5px}nav.top .links a.btn{display:none}nav.top .navcta{display:inline-flex;margin-left:auto}}
+
+/* En-tête jaune des pages intérieures */
+.ph{background:var(--yel);--ink:#101418;--bg:#fff;--slate:#3f3b26;--soft:#f3cc3a;--line:#e6c03a;color:var(--ink)}
+.ph .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.ph h1{font-size:clamp(44px,6vw,72px);line-height:.98}
+.ph .lead{margin-top:18px}
+.ph .cta{margin-top:26px}
+.ph aside{font-weight:600;font-size:16px;line-height:1.5;border-left:2px solid var(--ink);padding-left:18px}
+@media(max-width:860px){.ph .wrap{grid-template-columns:1fr}}
+
+/* Étiquettes */
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:16px 0 0}
+.tags li{font-size:13px;font-weight:700;padding:5px 10px;border-radius:6px;background:var(--soft)}
+
+/* Expériences */
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 40px;padding-block:30px;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.when{font-weight:700;font-size:15px}
+.when small{display:block;font-weight:500;font-size:14px;color:var(--slate);margin-top:2px}
+.job h3{font-size:clamp(19px,1.9vw,22px)}
+.org{font-weight:500;color:var(--slate);margin-top:4px}
+.org b{color:var(--ink);font-weight:700}
+ul.do{margin:14px 0 0;padding-left:20px;max-width:76ch}
+ul.do li{margin-bottom:6px}ul.do li::marker{color:var(--slate)}
+.other{margin-top:8px;padding:20px 24px;border-radius:10px;background:var(--soft);display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 40px}
+@media(max-width:720px){.job,.other{grid-template-columns:1fr}.when small{display:inline;margin-left:8px}}
+
+/* Blocs de compétences */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.grp{background:var(--bg);border-radius:12px;padding:22px 22px 24px}
+.grp h3{margin-bottom:14px}.grp .tags{margin:0}
+.grp .tags li{background:var(--soft);font-size:14px;padding:6px 11px}
+.grp p{color:var(--slate);font-size:15px}.grp p b{color:var(--ink)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:16px}
+
+/* Formation */
+.edu{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px}
+.col{font-size:15px;color:var(--slate);font-weight:700;margin-bottom:6px;letter-spacing:0}
+.row{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 24px;padding-block:16px;border-top:1px solid var(--line)}
+.row .when{font-size:14px}
+.row p:not(.when){color:var(--slate);font-size:15px;margin-top:2px}
+@media(max-width:860px){.edu{grid-template-columns:1fr}}
+@media(max-width:480px){.row{grid-template-columns:1fr}}
+
+/* Cartes */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:12px;padding:26px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);text-decoration:none}
+a.card:hover{border-color:var(--ink)}
+.card p{color:var(--slate)}
+.card .go{margin-top:auto;padding-top:8px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--yel);display:grid;place-items:center;color:#101418}
+.ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Étapes numérotées (une vraie séquence) */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:18px;border-top:2px solid var(--ink)}
+.steps li::before{content:counter(s);display:block;font-weight:800;font-size:15px;margin-bottom:8px;color:var(--slate)}
+.steps h3{margin-bottom:6px}.steps p{color:var(--slate);font-size:15px}
+
+/* Bandeau d'appel au contact */
+.call .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px}
+.call h2{margin-bottom:10px}
+.call p{color:var(--slate);max-width:56ch;font-size:17px}
+
+/* Pied de page */
+footer.ft{background:#101418;color:#eef1f4;padding:56px max(5vw,16px) 28px;border-top:1px solid #283038}
+footer.ft .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1.2fr);gap:32px}
+footer.ft .mono{background:#ffd84a;color:#101418}
+footer.ft .me{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:#eef1f4}
+footer.ft p,footer.ft li{color:#a3adb8;font-size:15px}
+footer.ft h3{font-size:15px;color:#eef1f4;margin-bottom:10px}
+footer.ft ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer.ft a{color:#eef1f4;text-decoration:none}footer.ft a:hover{text-decoration:underline}
+footer.ft .copy{grid-column:1/-1;border-top:1px solid #283038;padding-top:20px;font-size:14px}
+@media(max-width:760px){footer.ft .wrap{grid-template-columns:1fr}}
+
+.print-only{display:none}
+.ex{display:inline-block;font-size:13px;font-weight:700;padding:3px 9px;border-radius:6px;background:#fde7e3;color:#8a2a17}
+
+/* Impression : la page Parcours devient un CV de deux pages A4 */
+@media print{
+  @page{size:A4;margin:11mm 13mm}
+  :root{color-scheme:light;--bg:#fff;--ink:#101418;--slate:#4a5560;--line:#dfe2e6;--soft:#f2f3f5}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:9.6pt;line-height:1.42}
+  nav.top,footer.ft,.ph,.call,.skip,.no-print{display:none!important}
+  .print-only{display:block}
+  .pcv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4pt 10mm;align-items:end;padding-bottom:8pt;border-bottom:1.5pt solid #101418}
+  .pcv h1{font-size:24pt}.pcv .role{font-size:11.5pt;font-weight:700;margin-top:4pt}
+  .pcv p{font-size:9.2pt}.pcv .r{text-align:right}
+  .band{padding:0;margin-top:12pt}.soft{background:none}
+  h2{font-size:14pt;margin-bottom:6pt;padding-bottom:3pt;border-bottom:1pt solid #dfe2e6}
+  .job{grid-template-columns:30mm minmax(0,1fr);gap:2pt 8mm;padding-block:6pt;break-inside:avoid}
+  .when{font-size:9pt}.when small{font-size:8.5pt}
+  .job h3{font-size:11pt}.org{margin-top:0}
+  ul.do{margin-top:3pt}ul.do li{margin-bottom:1pt}
+  .tags{gap:3pt;margin-top:5pt}.tags li{font-size:8pt;padding:1pt 6pt}
+  .other{grid-template-columns:30mm minmax(0,1fr);gap:2pt 8mm;padding:6pt 8pt;break-inside:avoid}
+  .skills,.duo{grid-template-columns:repeat(2,minmax(0,1fr));gap:6pt}.duo{margin-top:6pt}
+  .grp{padding:7pt 9pt;border:1pt solid #dfe2e6;break-inside:avoid}.grp h3{font-size:10pt;margin-bottom:5pt}.grp .tags li{font-size:8pt;padding:1pt 6pt}.grp p{font-size:9pt}
+  .edu{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:0 8mm}
+  .row{grid-template-columns:24mm minmax(0,1fr);gap:1pt 4mm;padding-block:5pt;break-inside:avoid}
+  .row h4{font-size:10pt}.row p:not(.when){font-size:8.8pt}.col{font-size:9pt}
+  a{text-decoration:none}
+}

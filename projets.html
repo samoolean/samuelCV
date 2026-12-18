@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets Unreal Engine</title>
+<meta name="search" content="Page portfolio de projets de jeux vidéo développés sous Unreal Engine en C++. Chaque projet a une grande image, une description, ce qui a été codé et des liens vers une vidéo et le code. En-tête jaune et fiches projet larges, façon portfolio de développeur de jeux.">
+<meta name="description" content="Projets de jeux vidéo de Samuel Choisi, développés sous Unreal Engine en C++.">
+<link rel="canonical" href="https://cv.samooengine.com/projets.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#liste">Aller au contenu</a>
+
+<nav class="top" aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="me" href="index.html"><span class="mono" aria-hidden="true">SC</span>Samuel Choisi</a>
+    <a class="btn main sm navcta" href="contact.html">Contact</a>
+    <div class="links">
+      <a href="index.html">Accueil</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="services.html">Services</a>
+      <a href="projets.html" aria-current="page">Projets</a>
+      <a class="btn main sm" href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="ph band">
+  <div class="wrap">
+    <div>
+      <h1>Projets Unreal Engine</h1>
+      <p class="lead">Je développe des jeux sur Unreal Engine et j'écris leur logique en C++. Voici une sélection de mes projets.</p>
+    </div>
+    <aside>Unreal Engine<br>C++</aside>
+  </div>
+</header>
+
+<main>
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 48px;align-items:center;padding-block:36px;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.shot{border-radius:14px;overflow:hidden;background:#101418;aspect-ratio:16/9}
+.shot svg,.shot img{width:100%;height:100%;display:block;object-fit:cover}
+.proj h3{font-size:clamp(24px,2.6vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:10px}
+.proj .meta{color:var(--slate);font-weight:600;margin-top:6px}
+.proj .txt{margin-top:14px;max-width:56ch}
+.proj h4{margin-top:18px;font-size:15px}
+.proj .cta{margin-top:20px}
+@media(max-width:860px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="band" id="liste" aria-labelledby="h-list">
+  <div class="wrap">
+    <h2 id="h-list">Sélection de projets</h2>
+
+    <!--
+      MODÈLE DE PROJET : copiez ce bloc <article> pour chaque projet, puis :
+      - remplacez le dessin <svg> par une capture : <img src="images/mon-jeu.jpg" alt="Capture du jeu ...">
+      - remplacez le titre, le genre, la description et les points « Ce que j'ai codé »
+      - mettez vos vrais liens (vidéo YouTube, dépôt GitHub, page itch.io…)
+      - supprimez la ligne <p class="ex">…</p>
+    -->
+    <!-- <article class="proj">
+      <div class="shot">
+        <svg viewBox="0 0 640 360" role="img" aria-label="Illustration d'une scène de jeu en 3D : personnage sur une plateforme devant des montagnes">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb8ff"/><stop offset="1" stop-color="#cdeeff"/></linearGradient>
+            <linearGradient id="gnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3c6e8f"/><stop offset="1" stop-color="#244a63"/></linearGradient>
+          </defs>
+          <rect width="640" height="360" fill="url(#sky)"/>
+          <circle cx="500" cy="92" r="38" fill="#ffd84a"/>
+          <path d="M0 230l90-70 70 44 110-96 120 102 90-54 160 94v110H0z" fill="#a9d4ee"/>
+          <path d="M0 262l120-58 90 40 140-64 130 72 160-40v188H0z" fill="#79b2d6"/>
+          <path d="M0 290c120-24 260-30 400-14s180 8 240-6v90H0z" fill="url(#gnd)"/>
+          <path d="M210 262h220l18 14H192z" fill="#f2f5f8"/>
+          <path d="M192 276h256v22H192z" fill="#c7d2dc"/>
+          <path d="M448 276l0 22-18 0 18-22" fill="#9fb0bf"/>
+          <ellipse cx="318" cy="262" rx="26" ry="6" fill="#8b9aa8"/>
+          <rect x="302" y="186" width="32" height="74" rx="16" fill="#101418"/>
+          <rect x="306" y="190" width="7" height="60" rx="3.5" fill="#3a4450"/>
+          <rect x="314" y="204" width="16" height="8" rx="4" fill="#ffd84a"/>
+          <g fill="#ffd84a"><path d="M478 214l10 10-10 10-10-10z"/><path d="M528 196l8 8-8 8-8-8z"/><path d="M120 222l8 8-8 8-8-8z"/></g>
+          <path d="M80 120h70v14H80zM98 106h34v14H98z" fill="#fff" opacity=".8"/>
+        </svg>
+      </div>
+      <div>
+        <p class="ex">Exemple à remplacer par votre projet</p>
+        <h3>Nom du projet</h3>
+        <p class="meta">Genre du jeu, année</p>
+        <p class="txt">Décrivez le jeu en deux phrases : ce que fait le joueur, son objectif et ce qui rend le projet intéressant techniquement.</p>
+        <h4>Ce que j'ai codé en C++</h4>
+        <ul class="do">
+          <li>Par exemple : les déplacements et les actions du personnage</li>
+          <li>Par exemple : le système de score ou d'inventaire</li>
+          <li>Par exemple : l'intelligence artificielle des ennemis</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies"><li>Unreal Engine</li><li>C++</li></ul>
+        <div class="cta">
+          <a class="btn main" href="#">Voir la vidéo</a>
+          <a class="btn" href="#">Voir le code</a>
+        </div>
+      </div>
+    </article> -->
+
+  </div>
+</section>
+
+<section class="band call soft" aria-labelledby="h-call">
+  <div class="wrap">
+    <div>
+      <h2 id="h-call">Envie d'en voir plus ?</h2>
+      <p>Je peux vous montrer le code et vous expliquer mes choix techniques.</p>
+    </div>
+    <div class="cta">
+      <a class="btn main" href="contact.html">Me contacter</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div>
+      <p class="me"><span class="mono" aria-hidden="true">SC</span>Samuel Choisi</p>
+      <p style="margin-top:12px">Technicien support informatique N2, Paris et Île-de-France.</p>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="services.html">Services</a></li><li><a href="projets.html">Projets</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:samuel.choisi1@gmail.com">samuel.choisi1@gmail.com</a></li><li><a href="tel:+33782615975">07 82 61 59 75</a></li><li><a href="https://www.linkedin.com/in/samuel-choisi/" rel="noopener">LinkedIn</a></li></ul>
+    </div>
+    <p class="copy">© 2026 Samuel Choisi</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
